@@ -4,6 +4,10 @@
   </a>
 </p>
 
+### 🚀 About Me
+
+Aspiring Data Analyst turning messy datasets into clear, actionable insights. Focused on exploratory analysis, visualization, and practical web tools.
+
 ### 🛠️ Tech Stack
 
 <p align="left">
